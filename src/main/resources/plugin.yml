@@ -1,13 +1,16 @@
-name: SignShop
-version: 1.1.0
-main: de.server.signshop.SignShopPlugin
+name: ChestLog
+version: 1.0.0
+main: de.server.chestlog.ChestLogPlugin
 api-version: '1.21'
-softdepend: [Vault]
+description: A plugin to log and lock chest interactions.
 commands:
-  shop:
-    description: Konfiguriert, inspiziert und verwaltet SignShops
-    usage: /shop <set|admin> ...
+  lock:
+    description: Sperrt den anvisierten Container.
+    usage: /lock
+  unlock:
+    description: Entsperrt den anvisierten Container.
+    usage: /unlock
 permissions:
-  signshop.admin:
-    description: Erlaubt das Verwalten, Öffnen und Löschen aller Shops per ID oder vor Ort
+  chestlog.admin:
+    description: Erlaubt das Umgehen von Sperren.
     default: op
