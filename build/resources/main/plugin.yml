@@ -1,0 +1,16 @@
+name: ChestLog
+version: 1.0.0
+main: de.server.chestlog.ChestLogPlugin
+api-version: '1.21'
+description: A plugin to log and lock chest interactions.
+commands:
+  lock:
+    description: Sperrt den anvisierten Container.
+    usage: /lock
+  unlock:
+    description: Entsperrt den anvisierten Container.
+    usage: /unlock
+permissions:
+  chestlog.admin:
+    description: Erlaubt das Umgehen von Sperren.
+    default: op
